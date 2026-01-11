@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+<TextView
+android:text="Light Sensor Status"
+android:textSize="22sp"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:gravity="center" />
+
+<ProgressBar
+android:id="@+id/lightProgress"
+style="?android:attr/progressBarStyleHorizontal"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:max="300" />
+
+<TextView
+android:id="@+id/tvLuxValue"
+android:text="0 Lux"
+android:textSize="18sp"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:gravity="center"/>
+</LinearLayout>
